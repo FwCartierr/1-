@@ -12,7 +12,7 @@ const FILES = [
   "./script.js",
   "./images/forest.png",
   "./images/mountains.png",
-  "./images/river.png"
+  "./images/river.png",
   "./manifest.webmanifest",
 ];
 
