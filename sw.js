@@ -13,7 +13,7 @@ const FILES = [
   "./images/forest.png",
   "./images/mountains.png",
   "./images/river.png"
-  "./manifest.webmanifest"
+  "./manifest.webmanifest",
 ];
 
 self.addEventListener("install", (event) => {
