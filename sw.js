@@ -1,4 +1,4 @@
-const VERSION = "v1";
+const VERSION = "v2";
 const CACHE = `pwa-cache:${VERSION}`;
 const FILES = [
   "./",
