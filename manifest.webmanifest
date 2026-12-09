@@ -1,0 +1,15 @@
+{
+  "name": "На тропе — маршруты выходного дня",
+  "short_name": "На тропе",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8f8f8",
+  "theme_color": "#1e293b",
+  "icons": [
+    {
+      "src": "./images/mountains.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
