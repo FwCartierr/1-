@@ -7,7 +7,7 @@
   "theme_color": "#1e293b",
   "icons": [
     {
-      "src": "./images/mountains.png",
+      "src": "./images/icon.png",
       "sizes": "512x512",
       "type": "image/png"
     }
