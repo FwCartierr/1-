@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Форма — На тропе · V01</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="item.js" defer></script>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <span class="logo">На тропе · V01</span>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="content-box">
+
+      <nav class="top-nav">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+      </nav>
+
+      <h1>План прогулки</h1>
+      <p class="subtitle">Учебная форма. Данные пока не сохраняются.</p>
+
+      <form class="request-form" method="get" id="request-form">
+
+        <div class="form-field">
+          <label for="route">Название маршрута</label>
+          <select id="route" name="route" required>
+            <option value="">Выберите из списка</option>
+            <option value="forest">Лесная тропа</option>
+            <option value="river">Берег реки</option>
+            <option value="mountain">Горный обзор</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="quantity">Количество участников</label>
+          <input type="number" id="quantity" name="quantity" min="1" max="20" value="2">
+        </div>
+
+        <div class="form-field">
+          <label for="comment">Пожелания к прогулке</label>
+          <textarea id="comment" name="comment" rows="4" placeholder="Что хотелось бы увидеть?"></textarea>
+        </div>
+
+        <div class="form-field checkbox-group">
+          <label>
+            <input type="checkbox" name="guide" checked>
+            Нужен сопровождающий
+          </label>
+          <label>
+            <input type="checkbox" name="photo">
+            Остановка для фотографий
+          </label>
+        </div>
+
+        <div class="form-field">
+          <label for="distance">Темп прогулки</label>
+          <input type="range" id="distance" name="distance" min="1" max="10" value="5">
+          <p class="range-hint">1 — спокойный; 5 — быстрый</p>
+        </div>
+
+        <p>
+          <button type="submit">Записаться</button>
+        </p>
+
+        <!-- НОВОЕ: место для результата по лекции 24 -->
+        <p id="result" role="status" aria-live="polite"></p>
+
+      </form>
+
+      <div class="back-block">
+        <a href="catalog.html" class="back-link">Назад</a>
+        <p class="back-note">Показан фокус кнопки после перехода клавишей Tab.</p>
+      </div>
+
+      <p class="footer-text">Учебный прототип · Вариант 01</p>
+
+    </div>
+  </main>
+</body>
+</html>

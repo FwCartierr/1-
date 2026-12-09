@@ -1,0 +1,266 @@
+/* --- БАЗОВЫЕ НАСТРОЙКИ --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  background-color: #f8f8f8;
+  color: #1E293B;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+h1, h2 { color: #2E7D32; }
+a { color: #2E7D32; }
+
+main.page {
+  width: 92%;
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* --- ШАПКА САЙТА --- */
+.topbar {
+  background-color: #2E7D32;
+  color: white;
+  padding: 16px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+  text-decoration: none;
+}
+
+/* --- МЕНЮ --- */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+nav a {
+  display: block;
+  padding: 8px 12px;
+  text-decoration: none;
+  background-color: #FFFFFF;
+  color: #2E7D32;
+  border: 1px solid #2E7D32;
+  border-radius: 6px;
+  margin: 0;
+  max-width: 100%;
+}
+
+nav a:hover, nav a:focus-visible { text-decoration: underline; }
+
+/* --- ОСНОВНОЙ КОНТЕНТ --- */
+.content-box {
+  background: #F1F8E9;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+h1 { font-size: 28px; margin-bottom: 8px; }
+h2 { font-size: 24px; margin-bottom: 8px; }
+
+.subtitle {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 24px;
+}
+
+/* --- КАРТИНКИ --- */
+img { max-width: 100%; height: auto; }
+
+.content-box > img {
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  max-width: 18rem;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.description { font-size: 16px; margin-bottom: 20px; }
+
+/* --- КАРТОЧКИ --- */
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.products > .card {
+  flex: 1 1 16rem;
+  min-width: 0;
+  margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+article {
+  background: white;
+  border: 1px solid #DDD;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+article p { font-size: 15px; margin-bottom: 4px; }
+
+/* --- КНОПКИ «ВЫБРАТЬ» --- */
+.select-btn {
+  margin-top: auto;
+  padding: 10px 16px;
+  background-color: #2E7D32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+.select-btn:hover {
+  background-color: #1B5E20;
+}
+
+/* --- ПОДВАЛ --- */
+.footer-text {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  margin-top: 32px;
+}
+
+/* --- СТИЛИ ФОРМЫ --- */
+.request-form {
+  background-color: #FFFFFF;
+  border: 1px solid #94A3B8;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+.form-field { margin: 0 0 1rem; }
+
+.form-field > label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: bold;
+}
+
+.request-form input,
+.request-form select,
+.request-form textarea,
+.request-form button { font: inherit; }
+
+.request-form select,
+.request-form input[type="number"],
+.request-form textarea {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #64748B;
+  border-radius: 0.35rem;
+}
+
+.request-form input[type="range"] { accent-color: #2E7D32; width: 100%; }
+.request-form textarea { resize: vertical; }
+
+.request-form button {
+  padding: 0.65rem 1rem;
+  border: 2px solid #2E7D32;
+  border-radius: 0.35rem;
+  background-color: #2E7D32;
+  color: #FFFFFF;
+  cursor: pointer;
+}
+
+.range-hint { font-size: 14px; color: #555; margin-top: 4px; }
+
+.back-block { margin-top: 24px; margin-bottom: 24px; }
+.back-link {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #2E7D32;
+  text-decoration: underline;
+  font-size: 16px;
+}
+.back-note { font-size: 15px; color: #333; }
+
+.simple-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+  align-items: flex-start;
+}
+.simple-links a {
+  color: #2E7D32;
+  text-decoration: underline;
+  font-size: 16px;
+}
+
+.badge-green {
+  background-color: #2E7D32;
+  color: #FFFFFF;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.badge-yellow {
+  background-color: #FEF9C3;
+  color: #78350F;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #2E7D32;
+  margin: 0;
+}
+
+a:focus-visible, input:focus-visible, select:focus-visible,
+textarea:focus-visible, button:focus-visible {
+  outline: 3px solid #C2410C;
+  outline-offset: 3px;
+}
+
+/* --- АДАПТИВНОСТЬ --- */
+@media (max-width: 600px) {
+  main.page { padding: 0.75rem; }
+  .products > .card { flex-basis: 100%; }
+}

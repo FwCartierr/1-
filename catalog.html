@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог — На тропе · V01</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="catalog-page.js" defer></script>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <span class="logo">На тропе · V01</span>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="content-box">
+
+      <nav class="top-nav">
+        <a href="index.html">Главная</a>
+        <a href="item.html">Форма</a>
+      </nav>
+
+      <h1>Каталог маршрутов</h1>
+      
+      <!-- ПОИСК -->
+      <p>
+        <label for="search">лес</label>
+        <input id="search" type="search" placeholder="Введите часть названия">
+      </p>
+      
+      <!-- СЮДА СКРИПТ БУДЕТ ВСТАВЛЯТЬ КАРТОЧКИ -->
+      <div id="catalog-list" class="products"></div>
+      
+      <!-- СЧЕТЧИК -->
+      <p id="status" role="status"></p>
+
+      <p class="footer-text">Учебный прототип · Вариант 01</p>
+    </div>
+  </main>
+
+</body>
+</html>
