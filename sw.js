@@ -1,4 +1,4 @@
-const VERSION = "v3";
+const VERSION = "v4";
 const CACHE = `pwa-cache:${VERSION}`;
 const FILES = [
   "./",
@@ -11,9 +11,10 @@ const FILES = [
   "./item.js",
   "./script.js",
   "./images/forest.png",
-  "./images/mountains.png",
+   "./images/mountains.png",
   "./images/river.png",
   "./manifest.webmanifest",
+  "./images/icon.png"
 ];
 
 self.addEventListener("install", (event) => {
