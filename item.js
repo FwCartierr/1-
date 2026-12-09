@@ -1,4 +1,4 @@
-// --- 1. Расчёт (перенесено с пары 20 без изменений) ---
+// --- 1. Расчёт ---
 function getResult(quantityText, unitAmount, extraAmount) {
   if (quantityText.trim() === "") return "Ошибка: укажите количество";
   const quantity = Number(quantityText);
@@ -6,10 +6,10 @@ function getResult(quantityText, unitAmount, extraAmount) {
   if (quantity <= 0) return "Ошибка: нужно положительное целое количество";
   if (!Number.isInteger(quantity)) return "Ошибка: нужно положительное целое количество";
   const totalAmount = unitAmount * quantity + extraAmount;
-  return "Итого: " + totalAmount;
+  return "Итого: " + totalAmount + " ₽";
 }
 
-// --- 2. Константы расчёта (те же значения, что на паре 20) ---
+// --- 2. Константы расчёта ---
 const unitValue = 450;
 const extraValue = 100;
 
@@ -17,20 +17,26 @@ const extraValue = 100;
 const form = document.querySelector("form");
 const result = document.querySelector("#result");
 
+// Очищаем старый результат при любом изменении полей
+form.addEventListener("input", function () {
+  result.textContent = "";
+});
+
 // --- 4. Обработчик отправки ---
 form.addEventListener("submit", function (event) {
   event.preventDefault();
 
-  // Количество из поля
   const quantityText = document.querySelector("#quantity").value;
-
-  // Название выбранной позиции (видимая подпись, не value)
   const select = document.querySelector("#route");
   const itemName = select.options[select.selectedIndex].text;
 
-  // Расчёт
-  const message = getResult(quantityText, unitValue, extraValue);
+  // Для «Космических шахмат» берём цену 1200 ₽ и нулевую добавку
+  let currentUnit = unitValue;
+  let currentExtra = extraValue;
+  if (itemName === "Космические шахматы") {
+    currentUnit = 1200;
+    currentExtra = 0;
+  }
 
-  // Вывод на страницу
+  const message = getResult(quantityText, currentUnit, currentExtra);
   result.textContent = itemName + ". " + message;
-});

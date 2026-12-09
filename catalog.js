@@ -6,14 +6,14 @@ function getResult(quantityText, unitAmount, extraAmount) {
   if (quantity <= 0) return "Ошибка: нужно положительное целое количество";
   if (!Number.isInteger(quantity)) return "Ошибка: нужно положительное целое количество";
   const totalAmount = unitAmount * quantity + extraAmount;
-  return "Итого: " + totalAmount;
+  return "Итого: " + totalAmount + " ₽";
 }
 
 // --- 2. Массив каталога ---
 const catalog = [
-  { position: 1, name: "Лесная тропа", specs: "3 км · лёгкий маршрут", description: "Тень деревьев и тихая прогулка" },
-  { position: 2, name: "Берег реки", specs: "5 км · средний маршрут", description: "Дорожка вдоль воды и место отдыха" },
-  { position: 3, name: "Горный обзор", specs: "7 км · сложный маршрут", description: "Подъём и панорама с высоты" }
+  { position: 1, name: "Лесная тропа", specs: "3 км · лёгкий маршрут", description: "Тень деревьев и тихая прогулка", image: "./images/forest.png" },
+  { position: 2, name: "Берег реки", specs: "5 км · средний маршрут", description: "Дорожка вдоль воды и место отдыха", image: "./images/river.png" },
+  { position: 3, name: "Космические шахматы", specs: "1200 ₽ · настольная игра", description: "Логическая игра на трёх уровнях", image: "./images/mountains.png" }
 ];
 
 // --- 3. Переменные ---
